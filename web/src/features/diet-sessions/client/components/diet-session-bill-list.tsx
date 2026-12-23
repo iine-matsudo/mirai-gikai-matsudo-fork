@@ -28,7 +28,7 @@ export function DietSessionBillList({ session, bills }: Props) {
           />
         </h1>
         <p className="text-sm font-bold text-primary-accent">
-          過去の国会に提出された法案
+          過去の定例会に提出された議案
         </p>
       </div>
 
@@ -62,7 +62,7 @@ export function DietSessionBillList({ session, bills }: Props) {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1"
           >
-            国会議案情報へ
+            松戸市議会 議案情報へ
             <ExternalLink className="h-3 w-3" />
           </a>
         </div>
