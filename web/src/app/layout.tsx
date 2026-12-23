@@ -32,20 +32,20 @@ const isDev = process.env.NODE_ENV === "development";
 const isStaging = process.env.VERCEL_TARGET_ENV === "staging";
 const siteTitle = "みらい議会＠松戸市";
 const siteDescription =
-  "国会で今どんな法案が検討されているか、わかりやすく伝えるプラットフォーム";
-const siteName = "みらい議会";
+  "松戸市議会で今どんな議案が検討されているか、わかりやすく伝える市民有志の非公式サイト";
+const siteName = "みらい議会＠松戸市";
 const ogImage = {
   url: "/ogp.jpg",
   width: 1200,
   height: 630,
-  alt: "みらい議会のOGPイメージ",
+  alt: "みらい議会＠松戸市のOGPイメージ",
 };
 
 export const metadata: Metadata = {
   metadataBase: new URL(env.webUrl),
   title: siteTitle,
   description: siteDescription,
-  keywords: [siteName, "議案", "政治", "日本", "政策", "解説", "チームみらい"],
+  keywords: [siteName, "議案", "政治", "日本", "政策", "解説", "松戸市議会"],
   icons: {
     icon: isDev
       ? "/icons/pwa/icon_dev_192_v3.png"
