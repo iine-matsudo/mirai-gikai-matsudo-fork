@@ -50,7 +50,7 @@ export function DietQuestionsMore({ questions }: DietQuestionsMoreProps) {
   return (
     <div>
       <div className="text-sm font-bold text-mirai-text">
-        ほかに国会で質問されたこと
+        ほかに市議会で質問されたこと
       </div>
       <Collapsible
         open={open}

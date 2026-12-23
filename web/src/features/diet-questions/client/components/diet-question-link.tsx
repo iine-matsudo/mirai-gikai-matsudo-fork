@@ -29,7 +29,7 @@ export function DietQuestionLink({ questions }: DietQuestionLinkProps) {
   return (
     <div className="mt-4 mb-8 flex flex-col border-l-4 border-primary py-1 pl-4">
       <span className="text-[13px] font-bold text-primary-accent">
-        国会で質問されました
+        市議会で質問されました
       </span>
       {shown.map((q) => (
         <QuestionAnchor key={q.id} {...q} />

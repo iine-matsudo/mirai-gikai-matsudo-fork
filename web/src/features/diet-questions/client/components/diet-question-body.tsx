@@ -36,7 +36,7 @@ export function DietQuestionBody({ question }: DietQuestionBodyProps) {
               <Landmark className="size-5 text-primary-accent" />
               <span className="flex flex-col">
                 <span className="text-[15px] font-bold text-mirai-text">
-                  国会でのやり取りを見る
+                  会議録でのやり取りを見る
                 </span>
                 <span className="text-xs font-normal text-mirai-text-note">
                   {total > shown

@@ -56,7 +56,7 @@ export function DietExchangeList({ exchanges }: DietExchangeListProps) {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 self-end text-xs text-mirai-text-note"
             >
-              国会超速報で見る
+              会議録で見る
               <ExternalLink className="size-3" />
             </a>
           </div>
