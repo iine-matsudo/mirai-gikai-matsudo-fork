@@ -21,6 +21,7 @@ export function Footer() {
         <FooterLogoSection />
         <FooterPrimaryLinks />
         <FooterPolicies />
+        <p className="text-[12px] text-slate-700 mb-3">これは政党チームみらいが運営しているものではありません。市民が松戸市議会の議案を解説する非公式サイトです。<a href="https://github.com/iine-matsudo/mirai-gikai-matsudo-fork" target="_blank" rel="noreferrer" className="underline">ソースコード</a></p>
         <FooterCopyright />
       </div>
     </footer>
