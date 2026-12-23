@@ -39,17 +39,12 @@ export function HeaderClient({ difficultyLevel }: HeaderClientProps) {
               aria-label="ホーム"
             >
               <Image
-                src="/img/logo.svg"
-                alt="みらい議会"
-                width={42}
-                height={36}
+                src="/img/logo.png"
+                alt="みらい議会＠松戸市"
+                width={40}
+                height={40}
               />
-              <Image
-                src="/img/service-logo.svg"
-                alt="みらい議会"
-                width={115}
-                height={21}
-              />
+              <span className="text-lg font-bold">みらい議会＠松戸市</span>
             </Link>
           </div>
 

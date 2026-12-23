@@ -32,7 +32,7 @@ export function MiraiStanceCard({
               {/* チームみらいロゴ */}
               <div className="relative w-37 h-31">
                 <Image
-                  src="/img/logo.svg"
+                  src="/img/logo.png"
                   alt="チームみらい"
                   fill
                   className="object-contain"
